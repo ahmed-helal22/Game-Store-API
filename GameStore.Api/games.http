@@ -1,13 +1,13 @@
 GET  http://localhost:5035/games
 ###
-GET  http://localhost:5035/games/7
+GET  http://localhost:5035/games/1
 ###
 POST  http://localhost:5035/games
 content-type: application/json
 
 {
-    "name" : " ",
-    "genre" : "Action-adventure",
+    "name" : "a7a",
+    "GenreId" : 2,
     "price" : 59.99,
     "releaseDate" : "2017-08-21"
 }

@@ -9,7 +9,9 @@ obj/
 *.suo
 *.userosscache
 *.sln.docstates
-
+*.db
+*.db-shm
+*.db-wal
 # ملفات النظام والـ Logs
 *.log
 Thumbs.db
